@@ -1,0 +1,49 @@
+{
+  "India": {
+    "Karnataka": {
+      "specialties": ["Bisi Bele Bath", "Neer Dosa", "Mysore Pak"],
+      "famous_restaurants": [
+        {
+          "name": "Kudla Restaurant",
+          "city": "Mangalore",
+          "speciality": "Seafood Thali"
+        },
+        {
+          "name": "Nisarga",
+          "city": "Udupi",
+          "speciality": "Vegetarian Meals"
+        }
+      ]
+    },
+    "Gujarat": {
+      "specialties": ["Dhokla", "Thepla", "Undhiyu"],
+      "famous_restaurants": [
+        {
+          "name": "Gordhan Thal",
+          "city": "Ahmedabad",
+          "speciality": "Gujarati Thali"
+        },
+        {
+          "name": "Rajwadu",
+          "city": "Ahmedabad",
+          "speciality": "Kathiyawadi Cuisine"
+        }
+      ]
+    },
+    "Maharashtra": {
+      "specialties": ["Vada Pav", "Misal Pav", "Puran Poli"],
+      "famous_restaurants": [
+        {
+          "name": "Aaswad",
+          "city": "Mumbai",
+          "speciality": "Authentic Maharashtrian Food"
+        },
+        {
+          "name": "Durvankur",
+          "city": "Pune",
+          "speciality": "Unlimited Thali"
+        }
+      ]
+    }
+  }
+}
